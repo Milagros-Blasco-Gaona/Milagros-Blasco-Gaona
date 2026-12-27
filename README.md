@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Milagros-Blasco"><strong>GitHub</strong></a>
+  <a href="https://github.com/Milagros-Blasco-Gaona"><strong>GitHub</strong></a>
   &nbsp; • &nbsp; LinkedIn: coming soon
   &nbsp; • &nbsp; Portfolio: coming soon
   &nbsp; • &nbsp; Contact: coming soon
