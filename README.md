@@ -4,10 +4,9 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Milagros-Blasco-Gaona"><strong>GitHub</strong></a>
-  &nbsp; • &nbsp; LinkedIn: coming soon
-  &nbsp; • &nbsp; Portfolio: coming soon
-  &nbsp; • &nbsp; Contact: coming soon
+  <a href="https://www.linkedin.com/in/milagros-blasco-gaona-digital/"><strong>LinkedIn</strong></a>
+  &nbsp; • &nbsp; <a href="mailto:blascogaonamilagros@gmail.com"><strong>Email</strong></a>
+  &nbsp; • &nbsp; <a href="https://github.com/Milagros-Blasco-Gaona"><strong>GitHub</strong></a>
 </p>
 
 ### Marketing × Data × AI Engineering
@@ -62,4 +61,4 @@ More projects in marketing engineering, entrepreneurship, and AI-assisted buildi
 <p align="center"><strong>Think. Build. Grow.</strong><br />
 <em>Engineering measurable growth with curiosity, evidence and an entrepreneurial mindset.</em></p>
 
-<!-- Future links: replace "coming soon" with verified public LinkedIn / portfolio URLs and a professional contact address the owner chooses to publish. -->
+<!-- Portfolio link will be added when published. -->
